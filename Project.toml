@@ -20,7 +20,7 @@ ZygoteRules = "700de1a5-db45-46bc-99cf-38207098b444"
 
 [compat]
 MonteCarloIntegration = "0.2, 0.3"
-QuasiMonteCarlo = "0.4.3"
+QuasiMonteCarlo = "0.4.3, 0.5"
 Aqua = "0.8"
 BenchmarkTools = "1"
 ComponentArrays = "0.15.37"
