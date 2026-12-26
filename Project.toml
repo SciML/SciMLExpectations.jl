@@ -15,8 +15,12 @@ RecursiveArrayTools = "731186ca-8d62-57ce-b412-fbd966d074cd"
 SciMLBase = "0bca4576-84f4-4d90-8ffe-ffa030f20462"
 StaticArrays = "90137ffa-7385-5640-81b9-e52037218182"
 Statistics = "10745b16-79ce-11e8-11f9-7d13ad32a3b2"
+
+[weakdeps]
 Zygote = "e88e6eb3-aa80-5325-afca-941959d7151f"
-ZygoteRules = "700de1a5-db45-46bc-99cf-38207098b444"
+
+[extensions]
+SciMLExpectationsZygoteExt = "Zygote"
 
 [compat]
 MonteCarloIntegration = "0.2, 0.3, 0.4"
@@ -49,7 +53,6 @@ StochasticDiffEq = "7"
 Test = "1"
 TestExtras = "0.3"
 Zygote = "0.7.11"
-ZygoteRules = "0.2.7"
 julia = "1.10"
 
 [extras]
@@ -73,6 +76,7 @@ SciMLTesting = "09d9d899-5365-40a9-917a-5f67fddea283"
 StochasticDiffEq = "789caeaf-c7a9-5a7d-9973-96adeb23e2a0"
 Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
 TestExtras = "5ed8adda-3752-4e41-b88a-e8b09835ee3a"
+Zygote = "e88e6eb3-aa80-5325-afca-941959d7151f"
 
 [targets]
-test = ["QuasiMonteCarlo", "MonteCarloIntegration", "Test", "Aqua", "SafeTestsets", "SciMLTesting", "TestExtras", "PkgBenchmark", "BenchmarkTools", "ReferenceTests", "Random", "OrdinaryDiffEq", "ComponentArrays", "ForwardDiff", "Integrals", "Cubature", "Cuba", "FiniteDiff", "RecursiveArrayTools", "StochasticDiffEq"]
+test = ["QuasiMonteCarlo", "MonteCarloIntegration", "Test", "Aqua", "SafeTestsets", "SciMLTesting", "TestExtras", "PkgBenchmark", "BenchmarkTools", "ReferenceTests", "Random", "OrdinaryDiffEq", "ComponentArrays", "ForwardDiff", "Integrals", "Cubature", "Cuba", "FiniteDiff", "RecursiveArrayTools", "StochasticDiffEq", "Zygote"]
