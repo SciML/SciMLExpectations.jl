@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="referrer" content="no-referrer"/><title>Home · SciMLExpectations.jl</title><meta name="title" content="Home · SciMLExpectations.jl"/><meta property="og:title" content="Home · SciMLExpectations.jl"/><meta property="twitter:title" content="Home · SciMLExpectations.jl"/><meta name="description" content="Documentation for SciMLExpectations.jl."/><meta property="og:description" content="Documentation for SciMLExpectations.jl."/><meta property="twitter:description" content="Documentation for SciMLExpectations.jl."/><meta property="og:url" content="https://docs.sciml.ai/SciMLExpectations/stable/"/><meta property="twitter:url" content="https://docs.sciml.ai/SciMLExpectations/stable/"/><link rel="canonical" href="https://docs.sciml.ai/SciMLExpectations/stable/"/><script data-outdated-warner src="assets/warner.js"></script><link href="https://cdnjs.cloudflare.com/ajax/libs/lato-font/3.0.0/css/lato-font.min.css" rel="stylesheet" type="text/css"/><link href="https://cdnjs.cloudflare.com/ajax/libs/juliamono/0.63.2/juliamono.min.css" rel="stylesheet" type="text/css"/><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/fontawesome.min.css" rel="stylesheet" type="text/css"/><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/solid.min.css" rel="stylesheet" type="text/css"/><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/brands.min.css" rel="stylesheet" type="text/css"/><link href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.8/katex.min.css" rel="stylesheet" type="text/css"/><script>documenterBaseURL="."</script><script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.6/require.min.js" data-main="assets/documenter.js"></script><script src="search_index.js"></script><script src="siteinfo.js"></script><script src="../versions.js"></script><link class="docs-theme-link" rel="stylesheet" type="text/css" href="assets/themes/catppuccin-mocha.css" data-theme-name="catppuccin-mocha"/><link class="docs-theme-link" rel="stylesheet" type="text/css" href="assets/themes/catppuccin-macchiato.css" data-theme-name="catppuccin-macchiato"/><link class="docs-theme-link" rel="stylesheet" type="text/css" href="assets/themes/catppuccin-frappe.css" data-theme-name="catppuccin-frappe"/><link class="docs-theme-link" rel="stylesheet" type="text/css" href="assets/themes/catppuccin-latte.css" data-theme-name="catppuccin-latte"/><link class="docs-theme-link" rel="stylesheet" type="text/css" href="assets/themes/documenter-dark.css" data-theme-name="documenter-dark" data-theme-primary-dark/><link class="docs-theme-link" rel="stylesheet" type="text/css" href="assets/themes/documenter-light.css" data-theme-name="documenter-light" data-theme-primary/><script src="assets/themeswap.js"></script><link href="assets/favicon.ico" rel="icon" type="image/x-icon"/></head><body><div id="documenter"><nav class="docs-sidebar"><a class="docs-logo" href><img src="assets/logo.png" alt="SciMLExpectations.jl logo"/></a><div class="docs-package-name"><span class="docs-autofit"><a href>SciMLExpectations.jl</a></span></div><button class="docs-search-query input is-rounded is-small is-clickable my-2 mx-auto py-1 px-2" id="documenter-search-query">Search docs (Ctrl + /)</button><ul class="docs-menu"><li class="is-active"><a class="tocitem" href>Home</a><ul class="internal"><li><a class="tocitem" href="#Installation"><span>Installation</span></a></li><li><a class="tocitem" href="#Contributing"><span>Contributing</span></a></li><li><a class="tocitem" href="#Reproducibility"><span>Reproducibility</span></a></li></ul></li><li><span class="tocitem">Tutorials</span><ul><li><a class="tocitem" href="tutorials/introduction/">An Introduction to Expectations via SciMLExpectations.jl</a></li><li><a class="tocitem" href="tutorials/optimization_under_uncertainty/">Optimization Under Uncertainty</a></li><li><a class="tocitem" href="tutorials/gpu_bayesian/">GPU-Accelerated Data-Driven Bayesian Uncertainty Quantification with Koopman Operators</a></li><li><a class="tocitem" href="tutorials/process_noise/">Expectation of Process Noise</a></li></ul></li><li><span class="tocitem">Manual</span><ul><li><a class="tocitem" href="manual/problem/">ExpectationProblem</a></li><li><a class="tocitem" href="manual/solve/">Solving Expectation Problems</a></li><li><a class="tocitem" href="manual/algorithms/">Expectation Algorithms</a></li><li><a class="tocitem" href="manual/reexports/">Reexported integration algorithms</a></li></ul></li></ul><div class="docs-version-selector field has-addons"><div class="control"><span class="docs-label button is-static is-size-7">Version</span></div><div class="docs-selector control is-expanded"><div class="select is-fullwidth is-size-7"><select id="documenter-version-selector"></select></div></div></div></nav><div class="docs-main"><header class="docs-navbar"><a class="docs-sidebar-button docs-navbar-link fa-solid fa-bars is-hidden-desktop" id="documenter-sidebar-button" href="#"></a><nav class="breadcrumb"><ul class="is-hidden-mobile"><li class="is-active"><a href>Home</a></li></ul><ul class="is-hidden-tablet"><li class="is-active"><a href>Home</a></li></ul></nav><div class="docs-right"><a class="docs-navbar-link" href="https://github.com/SciML/SciMLExpectations.jl" title="View the repository on GitHub"><span class="docs-icon fa-brands"></span><span class="docs-label is-hidden-touch">GitHub</span></a><a class="docs-navbar-link" href="https://github.com/SciML/SciMLExpectations.jl/blob/master/docs/src/index.md" title="Edit source on GitHub"><span class="docs-icon fa-solid"></span></a><a class="docs-settings-button docs-navbar-link fa-solid fa-gear" id="documenter-settings-button" href="#" title="Settings"></a><a class="docs-article-toggle-button fa-solid fa-chevron-up" id="documenter-article-toggle-button" href="javascript:;" title="Collapse all docstrings"></a></div></header><article class="content" id="documenter-page"><h1 id="SciMLExpectations.jl:-Expected-Values-of-Simulations-and-Uncertainty-Quantification"><a class="docs-heading-anchor" href="#SciMLExpectations.jl:-Expected-Values-of-Simulations-and-Uncertainty-Quantification">SciMLExpectations.jl: Expected Values of Simulations and Uncertainty Quantification</a><a id="SciMLExpectations.jl:-Expected-Values-of-Simulations-and-Uncertainty-Quantification-1"></a><a class="docs-heading-anchor-permalink" href="#SciMLExpectations.jl:-Expected-Values-of-Simulations-and-Uncertainty-Quantification" title="Permalink"></a></h1><p>SciMLExpectations.jl is a package for quantifying the uncertainties of simulations by calculating the expectations of observables with respect to input uncertainties. Its goal is to make it fast and easy to compute solution moments in a differentiable way, to enable fast optimization under uncertainty.</p><div class="admonition is-category-warn" id="Warn-b19c83696db0ac49"><header class="admonition-header">Warn<a class="admonition-anchor" href="#Warn-b19c83696db0ac49" title="Permalink"></a></header><div class="admonition-body"><p>This package is still under heavy construction. Use at your own risk!</p></div></div><h2 id="Installation"><a class="docs-heading-anchor" href="#Installation">Installation</a><a id="Installation-1"></a><a class="docs-heading-anchor-permalink" href="#Installation" title="Permalink"></a></h2><p>To install SciMLExpectations.jl, use the Julia package manager:</p><pre><code class="language-julia hljs">using Pkg
-Pkg.add(&quot;SciMLExpectations&quot;)</code></pre><h2 id="Contributing"><a class="docs-heading-anchor" href="#Contributing">Contributing</a><a id="Contributing-1"></a><a class="docs-heading-anchor-permalink" href="#Contributing" title="Permalink"></a></h2><ul><li><p>Please refer to the <a href="https://docs.sciml.ai/ColPrac/stable/">SciML ColPrac: Contributor&#39;s Guide on Collaborative Practices for Community Packages</a> for guidance on PRs, issues, and other matters relating to contributing to SciML.</p></li><li><p>See the <a href="https://github.com/SciML/SciMLStyle">SciML Style Guide</a> for common coding practices and other style decisions.</p></li><li><p>There are a few community forums:</p><ul><li>The #diffeq-bridged and #sciml-bridged channels in the <a href="https://julialang.org/slack/">Julia Slack</a></li><li>The #diffeq-bridged and #sciml-bridged channels in the <a href="https://julialang.zulipchat.com/#narrow/stream/279055-sciml-bridged">Julia Zulip</a></li><li>On the <a href="https://discourse.julialang.org">Julia Discourse forums</a></li><li>See also <a href="https://sciml.ai/community/">SciML Community page</a></li></ul></li></ul><h2 id="Reproducibility"><a class="docs-heading-anchor" href="#Reproducibility">Reproducibility</a><a id="Reproducibility-1"></a><a class="docs-heading-anchor-permalink" href="#Reproducibility" title="Permalink"></a></h2><details><summary>The documentation of this SciML package was built using these direct dependencies,</summary><pre class="documenter-example-output"><code class="nohighlight hljs ansi"><span class="sgr32"><span class="sgr1">Status</span></span> `~/_work/SciMLExpectations.jl/SciMLExpectations.jl/docs/Project.toml`
+Pkg.add(&quot;SciMLExpectations&quot;)</code></pre><h2 id="Contributing"><a class="docs-heading-anchor" href="#Contributing">Contributing</a><a id="Contributing-1"></a><a class="docs-heading-anchor-permalink" href="#Contributing" title="Permalink"></a></h2><ul><li><p>Please refer to the <a href="https://docs.sciml.ai/ColPrac/stable/">SciML ColPrac: Contributor&#39;s Guide on Collaborative Practices for Community Packages</a> for guidance on PRs, issues, and other matters relating to contributing to SciML.</p></li><li><p>See the <a href="https://github.com/SciML/SciMLStyle">SciML Style Guide</a> for common coding practices and other style decisions.</p></li><li><p>There are a few community forums:</p><ul><li>The #diffeq-bridged and #sciml-bridged channels in the <a href="https://julialang.org/slack/">Julia Slack</a></li><li>The #diffeq-bridged and #sciml-bridged channels in the <a href="https://julialang.zulipchat.com/#narrow/stream/279055-sciml-bridged">Julia Zulip</a></li><li>On the <a href="https://discourse.julialang.org">Julia Discourse forums</a></li><li>See also <a href="https://sciml.ai/community/">SciML Community page</a></li></ul></li></ul><h2 id="Reproducibility"><a class="docs-heading-anchor" href="#Reproducibility">Reproducibility</a><a id="Reproducibility-1"></a><a class="docs-heading-anchor-permalink" href="#Reproducibility" title="Permalink"></a></h2><details><summary>The documentation of this SciML package was built using these direct dependencies,</summary><pre class="documenter-example-output"><code class="nohighlight hljs ansi"><span class="sgr32"><span class="sgr1">Status</span></span> `~/work/SciMLExpectations.jl/SciMLExpectations.jl/docs/Project.toml`
   <span class="sgr90">[8a292aeb] </span>Cuba v2.3.0
   <span class="sgr90">[2b5f629d] </span>DiffEqBase v7.23.3
   <span class="sgr90">[071ae1c0] </span>DiffEqGPU v3.24.1
@@ -9,16 +9,16 @@ Pkg.add(&quot;SciMLExpectations&quot;)</code></pre><h2 id="Contributing"><a clas
   <span class="sgr90">[31c24e10] </span>Distributions v0.25.136
   <span class="sgr90">[e30172f5] </span>Documenter v1.20.0
   <span class="sgr90">[f6369f11] </span>ForwardDiff v1.5.1
-  <span class="sgr90">[de52edbc] </span>Integrals v5.6.1
+  <span class="sgr90">[de52edbc] </span>Integrals v5.6.2
   <span class="sgr90">[5ab0869b] </span>KernelDensity v0.6.13
-  <span class="sgr90">[7f7a1694] </span>Optimization v5.9.2
+  <span class="sgr90">[7f7a1694] </span>Optimization v5.9.3
   <span class="sgr90">[fd9f6733] </span>OptimizationMOI v1.6.4
   <span class="sgr90">[4e6fcdb7] </span>OptimizationNLopt v0.3.23
-  <span class="sgr90">[1dea7af3] </span>OrdinaryDiffEq v7.8.3
+  <span class="sgr90">[1dea7af3] </span>OrdinaryDiffEq v7.8.4
   <span class="sgr90">[91a5bcdd] </span>Plots v1.41.11
-  <span class="sgr90">[0bca4576] </span>SciMLBase v3.63.1
-  <span class="sgr90">[afe9f18d] </span>SciMLExpectations v2.11.3 `~/_work/SciMLExpectations.jl/SciMLExpectations.jl`
-  <span class="sgr90">[1ed8b502] </span>SciMLSensitivity v7.119.17
+  <span class="sgr90">[0bca4576] </span>SciMLBase v3.63.7
+  <span class="sgr90">[afe9f18d] </span>SciMLExpectations v2.11.3 `~/work/SciMLExpectations.jl/SciMLExpectations.jl`
+  <span class="sgr90">[1ed8b502] </span>SciMLSensitivity v7.119.20
   <span class="sgr90">[f3b207a7] </span>StatsPlots v0.15.8
   <span class="sgr90">[789caeaf] </span>StochasticDiffEq v7.2.1
   <span class="sgr90">[fce5fe82] </span>Turing v0.49.1</code></pre></details><details><summary>and using this machine and Julia version.</summary><pre class="documenter-example-output"><code class="nohighlight hljs ansi">Julia Version 1.13.5
@@ -27,20 +27,16 @@ Build Info:
   Official https://julialang.org release
 Platform Info:
   OS: Linux (x86_64-linux-gnu)
-  CPU: 128 × AMD EPYC 9354 32-Core Processor
+  CPU: 4 × AMD EPYC 9V74 80-Core Processor
   WORD_SIZE: 64
   LLVM: libLLVM-20.1.8 (ORCJIT, znver4)
   GC: Built with stock GC
-Threads: 1 default, 1 interactive, 1 GC (on 4 virtual cores)
-Environment:
-  JULIA_CPU_THREADS = 4
-  JULIA_NUM_PRECOMPILE_TASKS = 4
-  JULIA_PKG_SERVER = http://pkg-cache.pkg-cache.svc.cluster.local</code></pre></details><details><summary>A more complete overview of all dependencies and their versions is also provided.</summary><pre class="documenter-example-output"><code class="nohighlight hljs ansi"><span class="sgr32"><span class="sgr1">Status</span></span> `~/_work/SciMLExpectations.jl/SciMLExpectations.jl/docs/Manifest.toml`
+Threads: 1 default, 1 interactive, 1 GC (on 4 virtual cores)</code></pre></details><details><summary>A more complete overview of all dependencies and their versions is also provided.</summary><pre class="documenter-example-output"><code class="nohighlight hljs ansi"><span class="sgr32"><span class="sgr1">Status</span></span> `~/work/SciMLExpectations.jl/SciMLExpectations.jl/docs/Manifest.toml`
   <span class="sgr90">[47edcb42] </span>ADTypes v1.25.1
   <span class="sgr90">[14f7f29c] </span>AMD v0.5.4
   <span class="sgr90">[a4c015fc] </span>ANSIColoredPrinters v0.0.1
   <span class="sgr90">[621f4979] </span>AbstractFFTs v1.5.0
-  <span class="sgr90">[80f14c24] </span>AbstractMCMC v5.20.1
+  <span class="sgr90">[80f14c24] </span>AbstractMCMC v5.22.0
   <span class="sgr90">[7a57a42e] </span>AbstractPPL v0.15.7
   <span class="sgr90">[6e696c72] </span>AbstractPlutoDingetjes v1.4.1
   <span class="sgr90">[1520ce14] </span>AbstractTrees v0.4.5
@@ -48,7 +44,7 @@ Environment:
   <span class="sgr90">[79e6a3ab] </span>Adapt v4.8.1
 <span class="sgr33">⌅</span> <span class="sgr90">[0bf59076] </span>AdvancedHMC v0.8.8
 <span class="sgr33">⌅</span> <span class="sgr90">[5b7e9947] </span>AdvancedMH v0.8.10
-  <span class="sgr90">[b5ca4192] </span>AdvancedVI v0.7.0
+  <span class="sgr90">[b5ca4192] </span>AdvancedVI v0.7.1
   <span class="sgr90">[66dad0bd] </span>AliasTables v1.1.3
   <span class="sgr90">[dce04be8] </span>ArgCheck v2.5.0
   <span class="sgr90">[ec485272] </span>ArnoldiMethod v0.4.0
@@ -63,12 +59,12 @@ Environment:
   <span class="sgr90">[e2ed5e7c] </span>Bijections v0.2.2
   <span class="sgr90">[76274a88] </span>Bijectors v0.16.6
   <span class="sgr90">[b2a6c25c] </span>BinaryHeaps v1.1.0
-  <span class="sgr90">[caf10ac8] </span>BipartiteGraphs v0.1.16
+  <span class="sgr90">[caf10ac8] </span>BipartiteGraphs v0.1.17
   <span class="sgr90">[8e7c35d0] </span>BlockArrays v1.11.0
-  <span class="sgr90">[70df07ce] </span>BracketingNonlinearSolve v1.15.1
+  <span class="sgr90">[70df07ce] </span>BracketingNonlinearSolve v1.17.0
   <span class="sgr90">[fa961155] </span>CEnum v1.0.0
   <span class="sgr90">[082447d4] </span>ChainRules v1.74.15
-  <span class="sgr90">[d360d2e6] </span>ChainRulesCore v1.27.0
+  <span class="sgr90">[d360d2e6] </span>ChainRulesCore v1.27.1
   <span class="sgr90">[0ca39b1e] </span>Chairmarks v1.3.1
   <span class="sgr90">[9e997f8a] </span>ChangesOfVariables v0.1.11
   <span class="sgr90">[aaaa29a8] </span>Clustering v0.15.9
@@ -86,7 +82,7 @@ Environment:
   <span class="sgr90">[9db33cc3] </span>CompilerCaching v0.6.1
   <span class="sgr90">[b152e2b5] </span>CompositeTypes v0.1.4
   <span class="sgr90">[a33af91c] </span>CompositionsBase v0.1.2
-  <span class="sgr90">[2569d6c7] </span>ConcreteStructs v0.2.9
+  <span class="sgr90">[2569d6c7] </span>ConcreteStructs v0.2.10
   <span class="sgr90">[88cd18e8] </span>ConsoleProgressMonitor v0.1.2
   <span class="sgr90">[187b0558] </span>ConstructionBase v1.6.1
   <span class="sgr90">[d38c429a] </span>Contour v0.6.3
@@ -98,7 +94,7 @@ Environment:
   <span class="sgr90">[8bb1440f] </span>DelimitedFiles v1.9.1
 <span class="sgr33">⌅</span> <span class="sgr90">[b429d917] </span>DensityInterface v0.4.0
   <span class="sgr90">[2b5f629d] </span>DiffEqBase v7.23.3
-  <span class="sgr90">[459566f4] </span>DiffEqCallbacks v4.20.1
+  <span class="sgr90">[459566f4] </span>DiffEqCallbacks v4.20.2
   <span class="sgr90">[071ae1c0] </span>DiffEqGPU v3.24.1
   <span class="sgr90">[77a26b50] </span>DiffEqNoiseProcess v5.36.7
   <span class="sgr90">[163ba53b] </span>DiffResults v1.1.0
@@ -111,12 +107,12 @@ Environment:
 <span class="sgr33">⌅</span> <span class="sgr90">[ffbed154] </span>DocStringExtensions v0.9.5
   <span class="sgr90">[e30172f5] </span>Documenter v1.20.0
   <span class="sgr90">[5b8099bc] </span>DomainSets v0.8.3
-  <span class="sgr90">[366bfd00] </span>DynamicPPL v0.42.15
+  <span class="sgr90">[366bfd00] </span>DynamicPPL v0.42.20
   <span class="sgr90">[7c1d4256] </span>DynamicPolynomials v0.7.1
   <span class="sgr90">[cad2338a] </span>EllipticalSliceSampling v2.0.0
   <span class="sgr90">[4e289a0a] </span>EnumX v1.0.7
-  <span class="sgr90">[7da242da] </span>Enzyme v0.13.228
-  <span class="sgr90">[f151be2c] </span>EnzymeCore v0.8.30
+  <span class="sgr90">[7da242da] </span>Enzyme v0.13.233
+  <span class="sgr90">[f151be2c] </span>EnzymeCore v0.8.31
   <span class="sgr90">[e2ba6199] </span>ExprTools v0.1.11
   <span class="sgr90">[21656369] </span>ExpressionExplorer v1.1.6
   <span class="sgr90">[55351af7] </span>ExproniconLite v0.10.16
@@ -139,8 +135,8 @@ Environment:
   <span class="sgr90">[77dc65aa] </span>FunctionWrappersWrappers v1.13.1
   <span class="sgr90">[d9f16b24] </span>Functors v0.5.5
   <span class="sgr90">[46192b85] </span>GPUArraysCore v0.2.2
-  <span class="sgr90">[61eb1bfa] </span>GPUCompiler v2.32.0
-  <span class="sgr90">[096a3bc2] </span>GPUToolbox v3.10.1
+  <span class="sgr90">[61eb1bfa] </span>GPUCompiler v2.33.1
+  <span class="sgr90">[096a3bc2] </span>GPUToolbox v3.11.0
   <span class="sgr90">[28b8d3ca] </span>GR v0.73.30
   <span class="sgr90">[a0844989] </span>Gamma v1.2.2
   <span class="sgr90">[d7ba0133] </span>Git v1.6.0
@@ -149,12 +145,12 @@ Environment:
   <span class="sgr90">[076d061b] </span>HashArrayMappedTries v0.2.0
   <span class="sgr90">[34004b35] </span>HypergeometricFunctions v0.3.31
   <span class="sgr90">[b5f81e59] </span>IOCapture v1.0.0
-  <span class="sgr90">[7869d1d1] </span>IRTools v0.4.25
+  <span class="sgr90">[7869d1d1] </span>IRTools v0.4.27
   <span class="sgr90">[3263718b] </span>ImplicitDiscreteSolve v2.3.1
   <span class="sgr90">[d25df0c9] </span>Inflate v0.1.5
   <span class="sgr90">[22cec73e] </span>InitialValues v0.3.1
   <span class="sgr90">[18e54dd8] </span>IntegerMathUtils v0.1.4
-  <span class="sgr90">[de52edbc] </span>Integrals v5.6.1
+  <span class="sgr90">[de52edbc] </span>Integrals v5.6.2
   <span class="sgr90">[85a1e053] </span>Interfaces v0.3.2
   <span class="sgr90">[a98d9a8b] </span>Interpolations v0.16.3
   <span class="sgr90">[8197267c] </span>IntervalSets v0.7.15
@@ -166,12 +162,13 @@ Environment:
   <span class="sgr90">[692b3bcd] </span>JLLWrappers v1.8.0
   <span class="sgr90">[682c06a0] </span>JSON v1.14.0
   <span class="sgr90">[ae98c720] </span>Jieko v0.2.1
+  <span class="sgr90">[3913dba9] </span>JuliaIR v0.4.0
   <span class="sgr90">[ccbc3e58] </span>JumpProcesses v10.3.0
 <span class="sgr33">⌅</span> <span class="sgr90">[63c18a36] </span>KernelAbstractions v0.9.48
   <span class="sgr90">[5ab0869b] </span>KernelDensity v0.6.13
-  <span class="sgr90">[ba0b0d4f] </span>Krylov v0.10.13
+  <span class="sgr90">[ba0b0d4f] </span>Krylov v0.10.14
   <span class="sgr90">[2faa5264] </span>LHLFactorization v2.6.0
-  <span class="sgr90">[929cbde3] </span>LLVM v10.13.0
+  <span class="sgr90">[929cbde3] </span>LLVM v10.14.1
   <span class="sgr90">[11f193de] </span>LMDB v3.0.2
   <span class="sgr90">[b964fa9f] </span>LaTeXStrings v1.4.1
 <span class="sgr33">⌅</span> <span class="sgr90">[23fbe1c1] </span>Latexify v0.16.18
@@ -180,9 +177,9 @@ Environment:
   <span class="sgr90">[21706172] </span>LazyJLLWrappers v1.2.7
   <span class="sgr90">[1d6d02ad] </span>LeftChildRightSiblingTrees v0.3.0
   <span class="sgr90">[6f1fad26] </span>Libtask v0.9.19
-  <span class="sgr90">[87fe0de2] </span>LineSearch v0.1.22
+  <span class="sgr90">[87fe0de2] </span>LineSearch v0.1.25
   <span class="sgr90">[d3d80556] </span>LineSearches v7.8.2
-  <span class="sgr90">[7ed4a6bd] </span>LinearSolve v5.23.1
+  <span class="sgr90">[7ed4a6bd] </span>LinearSolve v5.26.2
   <span class="sgr90">[6fdf6af0] </span>LogDensityProblems v2.2.1
   <span class="sgr90">[996a588d] </span>LogDensityProblemsAD v1.13.2
   <span class="sgr90">[2ab3a3ac] </span>LogExpFunctions v1.0.6
@@ -197,8 +194,8 @@ Environment:
   <span class="sgr90">[442fdcdd] </span>Measures v0.3.3
   <span class="sgr90">[e1d29d7a] </span>Missings v1.2.1
   <span class="sgr90">[dbe65cb8] </span>MistyClosures v2.1.0
-  <span class="sgr90">[7771a370] </span>ModelingToolkitBase v1.85.3
-  <span class="sgr90">[4886b29c] </span>MonteCarloIntegration v0.4.1
+  <span class="sgr90">[7771a370] </span>ModelingToolkitBase v1.86.1
+  <span class="sgr90">[4886b29c] </span>MonteCarloIntegration v0.4.2
   <span class="sgr90">[2e0e35c7] </span>Moshi v0.3.13
   <span class="sgr90">[46d2c3a1] </span>MuladdMacro v0.2.8
   <span class="sgr90">[102ac46a] </span>MultivariatePolynomials v0.6.7
@@ -209,33 +206,33 @@ Environment:
   <span class="sgr90">[872c559c] </span>NNlib v0.9.62
   <span class="sgr90">[77ba4419] </span>NaNMath v1.2.0
 <span class="sgr32">⌃</span> <span class="sgr90">[b8a86587] </span>NearestNeighbors v0.4.29
-  <span class="sgr90">[8913a72c] </span>NonlinearSolve v4.34.0
-  <span class="sgr90">[be0214bd] </span>NonlinearSolveBase v2.58.2
-  <span class="sgr90">[5959db7a] </span>NonlinearSolveFirstOrder v2.11.2
+  <span class="sgr90">[8913a72c] </span>NonlinearSolve v4.34.1
+  <span class="sgr90">[be0214bd] </span>NonlinearSolveBase v2.59.1
+  <span class="sgr90">[5959db7a] </span>NonlinearSolveFirstOrder v2.11.4
   <span class="sgr90">[9a2c21bd] </span>NonlinearSolveQuasiNewton v1.17.2
   <span class="sgr90">[26075421] </span>NonlinearSolveSpectralMethods v1.9.1
-<span class="sgr33">⌅</span> <span class="sgr90">[d8793406] </span>ObjectFile v0.5.1
+  <span class="sgr90">[d8793406] </span>ObjectFile v0.6.5
   <span class="sgr90">[510215fc] </span>Observables v0.5.7
   <span class="sgr90">[6fe1bfb0] </span>OffsetArrays v1.18.0
   <span class="sgr90">[429524aa] </span>Optim v2.3.2
   <span class="sgr90">[3bd65402] </span>Optimisers v0.4.14
-  <span class="sgr90">[7f7a1694] </span>Optimization v5.9.2
-  <span class="sgr90">[bca83a33] </span>OptimizationBase v5.10.5
+  <span class="sgr90">[7f7a1694] </span>Optimization v5.9.3
+  <span class="sgr90">[bca83a33] </span>OptimizationBase v5.11.2
   <span class="sgr90">[fd9f6733] </span>OptimizationMOI v1.6.4
   <span class="sgr90">[4e6fcdb7] </span>OptimizationNLopt v0.3.23
-  <span class="sgr90">[36348300] </span>OptimizationOptimJL v0.4.26
+  <span class="sgr90">[36348300] </span>OptimizationOptimJL v0.4.27
   <span class="sgr90">[bac558e1] </span>OrderedCollections v2.0.3
-  <span class="sgr90">[1dea7af3] </span>OrdinaryDiffEq v7.8.3
-  <span class="sgr90">[6ad6398a] </span>OrdinaryDiffEqBDF v2.6.2
-  <span class="sgr90">[bbf590c4] </span>OrdinaryDiffEqCore v4.23.1
-  <span class="sgr90">[50262376] </span>OrdinaryDiffEqDefault v2.6.3
-  <span class="sgr90">[4302a76b] </span>OrdinaryDiffEqDifferentiation v3.16.2
-  <span class="sgr90">[127b3ac7] </span>OrdinaryDiffEqNonlinearSolve v2.13.0
-  <span class="sgr90">[43230ef6] </span>OrdinaryDiffEqRosenbrock v2.9.3
+  <span class="sgr90">[1dea7af3] </span>OrdinaryDiffEq v7.8.4
+  <span class="sgr90">[6ad6398a] </span>OrdinaryDiffEqBDF v2.7.2
+  <span class="sgr90">[bbf590c4] </span>OrdinaryDiffEqCore v4.23.5
+  <span class="sgr90">[50262376] </span>OrdinaryDiffEqDefault v2.6.4
+  <span class="sgr90">[4302a76b] </span>OrdinaryDiffEqDifferentiation v3.16.3
+  <span class="sgr90">[127b3ac7] </span>OrdinaryDiffEqNonlinearSolve v2.13.2
+  <span class="sgr90">[43230ef6] </span>OrdinaryDiffEqRosenbrock v2.9.6
   <span class="sgr90">[b4bd8bb3] </span>OrdinaryDiffEqRosenbrockTableaus v2.4.2
-  <span class="sgr90">[2d112036] </span>OrdinaryDiffEqSDIRK v2.11.1
+  <span class="sgr90">[2d112036] </span>OrdinaryDiffEqSDIRK v2.11.4
   <span class="sgr90">[b1df2697] </span>OrdinaryDiffEqTsit5 v2.2.1
-  <span class="sgr90">[79d7bb75] </span>OrdinaryDiffEqVerner v2.5.3
+  <span class="sgr90">[79d7bb75] </span>OrdinaryDiffEqVerner v2.5.4
   <span class="sgr90">[90014a1f] </span>PDMats v0.11.41
   <span class="sgr90">[d96e819e] </span>Parameters v0.13.1
   <span class="sgr90">[69de0a69] </span>Parsers v3.0.6
@@ -255,7 +252,7 @@ Environment:
   <span class="sgr90">[43287f4e] </span>PtrArrays v1.4.0
   <span class="sgr90">[0c0d3e7f] </span>PureKLU v1.8.0
   <span class="sgr90">[1fd47b50] </span>QuadGK v2.11.3
-  <span class="sgr90">[8a4e6c94] </span>QuasiMonteCarlo v0.5.2
+  <span class="sgr90">[8a4e6c94] </span>QuasiMonteCarlo v0.5.4
   <span class="sgr90">[74087812] </span>Random123 v1.7.1
   <span class="sgr90">[e6cf234a] </span>RandomNumbers v1.6.0
 <span class="sgr32">⌃</span> <span class="sgr90">[c84ed2f1] </span>Ratios v0.4.3
@@ -265,7 +262,7 @@ Environment:
   <span class="sgr90">[c1ae055f] </span>RealDot v0.1.0
   <span class="sgr90">[3cdcf5f2] </span>RecipesBase v1.4.0
   <span class="sgr90">[01d81517] </span>RecipesPipeline v0.6.12
-  <span class="sgr90">[731186ca] </span>RecursiveArrayTools v4.7.0
+  <span class="sgr90">[731186ca] </span>RecursiveArrayTools v4.8.0
   <span class="sgr90">[189a3867] </span>Reexport v1.2.2
   <span class="sgr90">[2792f1a3] </span>RegistryInstances v0.1.0
   <span class="sgr90">[05181044] </span>RelocatableFolders v1.0.1
@@ -276,14 +273,14 @@ Environment:
   <span class="sgr90">[79098fc4] </span>Rmath v0.9.0
   <span class="sgr90">[f2b01f46] </span>Roots v3.0.18
   <span class="sgr90">[7e49a35a] </span>RuntimeGeneratedFunctions v0.5.28
-  <span class="sgr90">[9dfe8606] </span>SCCNonlinearSolve v1.17.1
-  <span class="sgr90">[0bca4576] </span>SciMLBase v3.63.1
-  <span class="sgr90">[afe9f18d] </span>SciMLExpectations v2.11.3 `~/_work/SciMLExpectations.jl/SciMLExpectations.jl`
+  <span class="sgr90">[9dfe8606] </span>SCCNonlinearSolve v1.17.2
+  <span class="sgr90">[0bca4576] </span>SciMLBase v3.63.7
+  <span class="sgr90">[afe9f18d] </span>SciMLExpectations v2.11.3 `~/work/SciMLExpectations.jl/SciMLExpectations.jl`
   <span class="sgr90">[19f34311] </span>SciMLJacobianOperators v0.1.21
   <span class="sgr90">[a6db7da4] </span>SciMLLogging v2.1.1
-  <span class="sgr90">[c0aeaf25] </span>SciMLOperators v1.30.7
+  <span class="sgr90">[c0aeaf25] </span>SciMLOperators v1.31.1
   <span class="sgr90">[431bcebd] </span>SciMLPublic v1.3.1
-  <span class="sgr90">[1ed8b502] </span>SciMLSensitivity v7.119.17
+  <span class="sgr90">[1ed8b502] </span>SciMLSensitivity v7.119.20
   <span class="sgr90">[53ae85a6] </span>SciMLStructures v1.10.7
   <span class="sgr90">[7e506255] </span>ScopedValues v1.6.2
   <span class="sgr90">[6c6a2e73] </span>Scratch v1.3.0
@@ -292,7 +289,7 @@ Environment:
   <span class="sgr90">[992d4aef] </span>Showoff v1.1.1
   <span class="sgr90">[05bca326] </span>SimpleDiffEq v1.18.2
   <span class="sgr90">[67d14529] </span>SimpleImageMetadata v0.1.0
-  <span class="sgr90">[727e6d20] </span>SimpleNonlinearSolve v2.15.1
+  <span class="sgr90">[727e6d20] </span>SimpleNonlinearSolve v2.15.3
   <span class="sgr90">[699a6c99] </span>SimpleTraits v0.9.6
   <span class="sgr90">[ed01d8cd] </span>Sobol v1.5.0
   <span class="sgr90">[a2af1166] </span>SortingAlgorithms v1.2.3
@@ -301,7 +298,7 @@ Environment:
   <span class="sgr90">[dc90abb0] </span>SparseInverseSubset v0.1.3
   <span class="sgr90">[0a514795] </span>SparseMatrixColorings v0.4.30
   <span class="sgr90">[276daf66] </span>SpecialFunctions v2.9.2
-<span class="sgr33">⌅</span> <span class="sgr90">[d9f839d0] </span>SpecializedDeepcopy v0.2.3
+  <span class="sgr90">[d9f839d0] </span>SpecializedDeepcopy v0.3.1
   <span class="sgr90">[0c0c59c1] </span>StarAlgebras v0.4.7
   <span class="sgr90">[90137ffa] </span>StaticArrays v1.9.26
   <span class="sgr90">[1e83bf80] </span>StaticArraysCore v1.4.5
@@ -326,10 +323,10 @@ Environment:
   <span class="sgr90">[09ab397b] </span>StructArrays v0.7.5
   <span class="sgr90">[53d494c1] </span>StructIO v0.3.1
   <span class="sgr90">[ec057cc2] </span>StructUtils v2.12.1
-  <span class="sgr90">[2efcf032] </span>SymbolicIndexingInterface v0.3.58
-  <span class="sgr90">[19f23fe9] </span>SymbolicLimits v1.3.3
-  <span class="sgr90">[d1185830] </span>SymbolicUtils v4.58.1
-  <span class="sgr90">[0c5d862f] </span>Symbolics v7.53.6
+  <span class="sgr90">[2efcf032] </span>SymbolicIndexingInterface v0.3.59
+  <span class="sgr90">[19f23fe9] </span>SymbolicLimits v1.3.6
+  <span class="sgr90">[d1185830] </span>SymbolicUtils v4.58.5
+  <span class="sgr90">[0c5d862f] </span>Symbolics v7.55.2
   <span class="sgr90">[ab02a1b2] </span>TableOperations v1.3.0
   <span class="sgr90">[3783bdb8] </span>TableTraits v1.0.1
   <span class="sgr90">[bd369af6] </span>Tables v1.14.0
@@ -350,7 +347,7 @@ Environment:
   <span class="sgr90">[d30d5f5c] </span>WeakCacheSets v0.1.1
   <span class="sgr90">[cc8bc4a8] </span>Widgets v0.6.8
   <span class="sgr90">[efce3f68] </span>WoodburyMatrices v1.1.0
-  <span class="sgr90">[e88e6eb3] </span>Zygote v0.7.23
+  <span class="sgr90">[e88e6eb3] </span>Zygote v0.7.25
   <span class="sgr90">[700de1a5] </span>ZygoteRules v0.2.8
 <span class="sgr33">⌅</span> <span class="sgr90">[68821587] </span>Arpack_jll v3.5.2+0
   <span class="sgr90">[6e34b625] </span>Bzip2_jll v1.0.11
@@ -378,6 +375,7 @@ Environment:
   <span class="sgr90">[c1c5ebd0] </span>LAME_jll v4.1.0
   <span class="sgr90">[88015f11] </span>LERC_jll v4.3.1
   <span class="sgr90">[dad2f222] </span>LLVMExtra_jll v0.0.62+0
+  <span class="sgr90">[a5c41ef1] </span>LLVMGPU_jll v1.6.1+0
   <span class="sgr90">[1d63c593] </span>LLVMOpenMP_jll v23.1.1+0
   <span class="sgr90">[6206cf0b] </span>LMDB_jll v1.0.4+0
   <span class="sgr90">[ad6e5548] </span>LibTracyClient_jll v0.13.1+0
@@ -500,4 +498,4 @@ Environment:
   <span class="sgr90">[8e850b90] </span>libblastrampoline_jll v5.15.0+0
   <span class="sgr90">[8e850ede] </span>nghttp2_jll v1.70.0+0
   <span class="sgr90">[3f19e933] </span>p7zip_jll v17.8.5+0
-<span class="sgr36"><span class="sgr1">Info</span></span> Packages marked with <span class="sgr32">⌃</span> and <span class="sgr33">⌅</span> have new versions available. Those with <span class="sgr32">⌃</span> may be upgradable, but those with <span class="sgr33">⌅</span> are restricted by compatibility constraints from upgrading. To see why use `status --outdated -m`</code></pre></details><p>You can also download the <a href="https://github.com/SciML/SciMLExpectations.jl/tree/gh-pages/v2.11.3/assets/Manifest.toml">manifest</a> file and the <a href="https://github.com/SciML/SciMLExpectations.jl/tree/gh-pages/v2.11.3/assets/Project.toml">project</a> file.</p></article><nav class="docs-footer"><a class="docs-footer-nextpage" href="tutorials/introduction/">An Introduction to Expectations via SciMLExpectations.jl »</a><div class="flexbox-break"></div><p class="footer-message">Powered by <a href="https://github.com/JuliaDocs/Documenter.jl">Documenter.jl</a> and the <a href="https://julialang.org/">Julia Programming Language</a>.</p></nav></div><div class="modal" id="documenter-settings"><div class="modal-background"></div><div class="modal-card"><header class="modal-card-head"><p class="modal-card-title">Settings</p><button class="delete"></button></header><section class="modal-card-body"><p><label class="label">Theme</label><div class="select"><select id="documenter-themepicker"><option value="auto">Automatic (OS)</option><option value="documenter-light">documenter-light</option><option value="documenter-dark">documenter-dark</option><option value="catppuccin-latte">catppuccin-latte</option><option value="catppuccin-frappe">catppuccin-frappe</option><option value="catppuccin-macchiato">catppuccin-macchiato</option><option value="catppuccin-mocha">catppuccin-mocha</option></select></div></p><hr/><p>This document was generated with <a href="https://github.com/JuliaDocs/Documenter.jl">Documenter.jl</a> version 1.20.0 on <span class="colophon-date" title="Wednesday 23 December 2026 04:25">Wednesday 23 December 2026</span>. Using Julia version 1.13.5.</p></section><footer class="modal-card-foot"></footer></div></div></div></body></html>
+<span class="sgr36"><span class="sgr1">Info</span></span> Packages marked with <span class="sgr32">⌃</span> and <span class="sgr33">⌅</span> have new versions available. Those with <span class="sgr32">⌃</span> may be upgradable, but those with <span class="sgr33">⌅</span> are restricted by compatibility constraints from upgrading. To see why use `status --outdated -m`</code></pre></details><p>You can also download the <a href="https://github.com/SciML/SciMLExpectations.jl/tree/gh-pages/v2.11.3/assets/Manifest.toml">manifest</a> file and the <a href="https://github.com/SciML/SciMLExpectations.jl/tree/gh-pages/v2.11.3/assets/Project.toml">project</a> file.</p></article><nav class="docs-footer"><a class="docs-footer-nextpage" href="tutorials/introduction/">An Introduction to Expectations via SciMLExpectations.jl »</a><div class="flexbox-break"></div><p class="footer-message">Powered by <a href="https://github.com/JuliaDocs/Documenter.jl">Documenter.jl</a> and the <a href="https://julialang.org/">Julia Programming Language</a>.</p></nav></div><div class="modal" id="documenter-settings"><div class="modal-background"></div><div class="modal-card"><header class="modal-card-head"><p class="modal-card-title">Settings</p><button class="delete"></button></header><section class="modal-card-body"><p><label class="label">Theme</label><div class="select"><select id="documenter-themepicker"><option value="auto">Automatic (OS)</option><option value="documenter-light">documenter-light</option><option value="documenter-dark">documenter-dark</option><option value="catppuccin-latte">catppuccin-latte</option><option value="catppuccin-frappe">catppuccin-frappe</option><option value="catppuccin-macchiato">catppuccin-macchiato</option><option value="catppuccin-mocha">catppuccin-mocha</option></select></div></p><hr/><p>This document was generated with <a href="https://github.com/JuliaDocs/Documenter.jl">Documenter.jl</a> version 1.20.0 on <span class="colophon-date" title="Saturday 26 December 2026 18:46">Saturday 26 December 2026</span>. Using Julia version 1.13.5.</p></section><footer class="modal-card-foot"></footer></div></div></div></body></html>
