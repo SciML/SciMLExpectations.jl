@@ -9,7 +9,7 @@ using Integrals: ArblibJL, ChangeOfVariables, CubaCuhre, CubaDivonne, CubaSUAVE,
     CubaVegas, CubatureJLh, CubatureJLp, FastTanhSinhQuadratureJL, GaussLegendre,
     HAdaptiveIntegrationJL, HCubatureJL, QuadGKJL, QuadratureRule, SimpsonsRule,
     TrapezoidalRule, VEGAS, VEGASMC
-import LinearAlgebra: Adjoint, norm
+import LinearAlgebra: Adjoint
 using Parameters: @unpack
 import RecursiveArrayTools: ArrayPartition
 import SciMLBase
@@ -17,8 +17,6 @@ import SciMLBase: BatchIntegralFunction, EnsembleProblem, EnsembleThreads,
     IntegralFunction, IntegralProblem, remake
 import StaticArrays: SVector
 import Statistics: mean
-import Zygote
-import ZygoteRules: @adjoint
 using PrecompileTools: @compile_workload, @setup_workload
 
 include("system_utils.jl")
