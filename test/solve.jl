@@ -32,11 +32,13 @@ quadalgs_batch = [CubatureJLh(), CubatureJLp(), CubaSUAVE(), CubaDivonne(), Cuba
     cov(x, u, p) = x, p
 
     sm = SystemMap(prob, Tsit5(), save_everystep = false)
+    sm_mc = SystemMap(prob, Tsit5(); save_everystep = false, seed = 0)
 
     analytical = (exp(A * tspan[end]) * [mean(d) for d in u0s_dist])
     @testset "Scalar Observable (nout = 1)" begin
         g(sol, p) = sol[1, end]
         exprob = ExpectationProblem(sm, g, cov, gd)
+        exprob_mc = ExpectationProblem(sm_mc, g, cov, gd)
         for alg in quadalgs
             @test solve(
                 exprob, Koopman(); quadalg = alg,
@@ -52,7 +54,7 @@ quadalgs_batch = [CubatureJLh(), CubatureJLp(), CubaSUAVE(), CubaDivonne(), Cuba
                 # @constinferred solve(exprob, Koopman(); quadalg = alg, batch = 5)[1]  # Commented b/c no "broken" inferred macros and is not stable due to Quadrature.jl
             end
         end
-        @test solve(exprob, MonteCarlo(10000)).u[1] ≈ analytical[1] rtol = 1.0e-2
+        @test solve(exprob_mc, MonteCarlo(10000)).u[1] ≈ analytical[1] rtol = 1.0e-2
         # `@constinferred solve(...)` cannot pass under `@testset`/`let` scope:
         # `Base.return_types(solve, Tuple{ODEProblem, Tsit5})` returns `Any` for
         # `let`-bound inputs (independent of SciMLBase version, see #218 bisect).
@@ -63,6 +65,7 @@ quadalgs_batch = [CubatureJLh(), CubatureJLp(), CubaSUAVE(), CubaDivonne(), Cuba
     @testset "Vector-Valued Observable (nout > 1)" begin
         g(sol, p) = sol[:, end]
         exprob = ExpectationProblem(sm, g, cov, gd)
+        exprob_mc = ExpectationProblem(sm_mc, g, cov, gd)
         for alg in quadalgs
             @test solve(
                 exprob, Koopman(); quadalg = alg, ireltol = 1.0e-3,
@@ -78,7 +81,7 @@ quadalgs_batch = [CubatureJLh(), CubatureJLp(), CubaSUAVE(), CubaDivonne(), Cuba
                 # @constinferred solve(exprob, Koopman(); quadalg = alg, batch = 5)[1]  # Commented b/c no "broken" inferred macros and is not stable due to Quadrature.jl
             end
         end
-        @test solve(exprob, MonteCarlo(10000)).u ≈ analytical rtol = 1.0e-2
+        @test solve(exprob_mc, MonteCarlo(10000)).u ≈ analytical rtol = 1.0e-2
         @constinferred getindex(getproperty(solve(exprob, MonteCarlo(10000)), :u), 1)
     end
 end
