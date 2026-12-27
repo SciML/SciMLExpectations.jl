@@ -40,7 +40,7 @@ end
 function GenericDistribution(d::Sampleable, ds...)
     dists = (d, ds...)
     pdf_func(x) = exp(sum(logpdf(f, y) for (f, y) in zip(dists, x)))
-    rand_func() = [rand(d) for d in dists]
+    rand_func() = collect(map(rand, dists))
     lb = SVector(map(minimum, dists)...)
     ub = SVector(map(maximum, dists)...)
 

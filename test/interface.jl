@@ -37,6 +37,17 @@ include("shared/setup.jl")
         end
         @constinferred rand(gd)
     end
+
+    @testset "Sampler return types" begin
+        for (dists, sample_type) in (
+                ((Uniform(-1, 1),), Vector{Float64}),
+                ((Uniform(-1, 1), truncated(Normal(), 0, 1)), Vector{Float64}),
+                ((Bernoulli(0.5), Uniform(-1, 1)), Vector{Real}),
+            )
+            gd = GenericDistribution(dists...)
+            @test (@inferred rand(gd)) isa sample_type
+        end
+    end
 end
 
 @testset "SystemMap" begin
