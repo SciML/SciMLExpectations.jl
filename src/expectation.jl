@@ -458,7 +458,6 @@ end
     )
 
     nout = length(primal)
-    # _norm = adalg.norm_partials ? norm : primalnorm(nout, norm)
 
     function integrate_pullbacks(Δ)
         function dfdp(x, params)
@@ -490,7 +489,6 @@ end
     ∂f_∂params(x, params) = only(Zygote.jacobian(p -> f(x, p), params))
     f_augmented(x, params) = [f(x, params); ∂f_∂params(x, params)...] #TODO need to match proper array type? promote_type???
     nout = length(f(sum(domain) / 2, params))
-    # _norm = adalg.norm_partials ? norm : primalnorm(nout, norm)
 
     res = integrate(
         quadalg, adalg, f_augmented, domain, params;
@@ -503,11 +501,6 @@ end
         return nothing, nothing, nothing, nothing, nothing, ∂params
     end
     primal, integrate_pullback
-end
-
-# define norm function based only on primal part of fused integrand
-function primalnorm(nout, fnorm)
-    return x -> fnorm(@view x[1:nout])
 end
 
 """
