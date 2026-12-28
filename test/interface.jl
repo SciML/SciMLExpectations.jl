@@ -48,6 +48,22 @@ include("shared/setup.jl")
             @test (@inferred rand(gd)) isa sample_type
         end
     end
+
+    @testset "Wide sampler" begin
+        for n in (31, 32, 64)
+            dists = ntuple(_ -> Uniform(-1, 1), n)
+            gd = GenericDistribution(dists...)
+
+            Random.seed!(0)
+            sample = rand(gd)
+            next_draw = rand()
+
+            Random.seed!(0)
+            @test sample == [rand(d) for d in dists]
+            @test next_draw == rand()
+            @test (@inferred rand(gd)) isa Vector{Float64}
+        end
+    end
 end
 
 @testset "SystemMap" begin
