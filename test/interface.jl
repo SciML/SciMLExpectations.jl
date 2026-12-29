@@ -37,6 +37,58 @@ include("shared/setup.jl")
         end
         @constinferred rand(gd)
     end
+
+    @testset "Sampler return types" begin
+        for (dists, sample_type) in (
+                ((Uniform(-1, 1),), Vector{Float64}),
+                ((Uniform(-1, 1), truncated(Normal(), 0, 1)), Vector{Float64}),
+                ((Bernoulli(0.5), Uniform(-1, 1)), Vector{Real}),
+            )
+            gd = GenericDistribution(dists...)
+            @test (@inferred rand(gd)) isa sample_type
+        end
+    end
+
+    @testset "Wide sampler" begin
+        for n in (31, 32, 64)
+            dists = ntuple(_ -> Uniform(-1, 1), n)
+            gd = GenericDistribution(dists...)
+
+            Random.seed!(0)
+            sample = rand(gd)
+            next_draw = rand()
+
+            Random.seed!(0)
+            @test sample == [rand(d) for d in dists]
+            @test next_draw == rand()
+            @test (@inferred rand(gd)) isa Vector{Float64}
+        end
+    end
+
+    @testset "Mixed-precision sampler allocations" begin
+        mix = MixtureModel(
+            ContinuousUnivariateDistribution[Normal(0.0f0, 1.0f0), Normal(0.0, 1.0)]
+        )
+        dists = ntuple(_ -> mix, 8)
+        observe(x, _) = Float64(first(x)) + Float64(last(x))
+        prob = ExpectationProblem(observe, GenericDistribution(dists...), nothing)
+        trajectories = 128
+        alg = MonteCarlo(trajectories)
+
+        function trial(prob, alg, seed)
+            Random.seed!(seed)
+            return solve(prob, alg).u
+        end
+
+        trial(prob, alg, 378)
+        warm = @timed trial(prob, alg, 378)
+        fresh = @timed trial(prob, alg, 553)
+
+        Random.seed!(553)
+        expected = mean(observe([rand(d) for d in dists], nothing) for _ in 1:trajectories)
+        @test fresh.value == expected
+        @test fresh.bytes <= 2^20 + 8 * warm.bytes
+    end
 end
 
 @testset "SystemMap" begin
