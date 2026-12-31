@@ -1,8 +1,6 @@
 using SciMLExpectations, OrdinaryDiffEq, Distributions, BenchmarkTools
-using StableRNGs
 
 const SUITE = BenchmarkGroup()
-const rng = StableRNG(123)
 
 # Pendulum ODE
 function pend!(du, u, p, t)
