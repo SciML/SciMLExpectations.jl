@@ -37,7 +37,6 @@ Parameters = "0.13"
 PrecompileTools = "1.2.1"
 Random = "1"
 RecursiveArrayTools = "4.3"
-ReferenceTests = "0.10"
 SafeTestsets = "0.1"
 SciMLBase = "3.21"
 SciMLTesting = "2.4"
@@ -63,7 +62,6 @@ Integrals = "de52edbc-65ea-441a-8357-d3a637375a31"
 OrdinaryDiffEq = "1dea7af3-3e70-54e6-95c3-0bf5283fa5ed"
 Random = "9a3f8284-a2c9-5f02-9a11-845980a1fd5c"
 RecursiveArrayTools = "731186ca-8d62-57ce-b412-fbd966d074cd"
-ReferenceTests = "324d217c-45ce-50fc-942e-d289b448e8cf"
 SafeTestsets = "1bc83da4-3b8d-516f-aca4-4fe02f6d838f"
 SciMLTesting = "09d9d899-5365-40a9-917a-5f67fddea283"
 StochasticDiffEq = "789caeaf-c7a9-5a7d-9973-96adeb23e2a0"
@@ -71,4 +69,4 @@ Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
 TestExtras = "5ed8adda-3752-4e41-b88a-e8b09835ee3a"
 
 [targets]
-test = ["QuasiMonteCarlo", "MonteCarloIntegration", "Test", "Aqua", "SafeTestsets", "SciMLTesting", "TestExtras", "ReferenceTests", "Random", "OrdinaryDiffEq", "ComponentArrays", "ForwardDiff", "Integrals", "Cubature", "Cuba", "FiniteDiff", "RecursiveArrayTools", "StochasticDiffEq"]
+test = ["QuasiMonteCarlo", "MonteCarloIntegration", "Test", "Aqua", "SafeTestsets", "SciMLTesting", "TestExtras", "Random", "OrdinaryDiffEq", "ComponentArrays", "ForwardDiff", "Integrals", "Cubature", "Cuba", "FiniteDiff", "RecursiveArrayTools", "StochasticDiffEq"]
