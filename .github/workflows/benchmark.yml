@@ -28,5 +28,5 @@ jobs:
         with:
           julia-version: ${{ matrix.version }}
           script: "benchmark/benchmarks.jl"
-          extra-pkgs: "OrdinaryDiffEq,Distributions,StableRNGs"
+          extra-pkgs: "OrdinaryDiffEq,Distributions"
           job-summary: true
